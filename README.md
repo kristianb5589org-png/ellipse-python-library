@@ -28,5 +28,9 @@ Start an interactive Python session (`py` or `python`) and import `ellipse`:
 ```python
 >>> import ellipse as el
 ```
+If you want ellipse to work in other python sessions, first download the pyproject.toml and then run
+```powershell
+py -m pip install .
+```
 
 *(i didnt have any ideas for a readme so i asked gemini to create one)*
