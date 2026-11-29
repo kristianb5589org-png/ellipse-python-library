@@ -60,3 +60,12 @@ def counter(prefix="Count: "):
 
     _set_hook(hook)
     print("Counter mode enabled for ... command.")
+
+def help():
+    print("""list of all the commands: 
+ellipse.ellipse("LABEL") - sets the display text of the ...
+ellipse.reset() - resets the ... display text to default
+ellipse.cycle("string", "string") - cycles between inputted strings. String count isnt limited
+ellipse.random_label("string", "string") - same as ellipse.cycle() but picks randomly
+ellipse.counter() - instead of text, ... displays a couuner that increments every time ... is executed
+ellipse.help() - list of all the commands""")
